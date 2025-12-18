@@ -1,0 +1,7 @@
+{
+  "name": "Milcent Malatji's Portfolio",
+  "description": "A professional portfolio website showcasing full-stack and AI/ML projects with an integrated Gemini AI assistant.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
